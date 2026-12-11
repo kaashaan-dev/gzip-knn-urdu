@@ -1,0 +1,22 @@
+{
+  "model": "mbert",
+  "dataset": "urdu_raw",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 474.0,
+  "full": {
+    "n": 262,
+    "acc": 0.6679389312977099,
+    "macro_f1": 0.6246232893631738
+  },
+  "dedup": {
+    "n": 261,
+    "acc": 0.6666666666666666,
+    "macro_f1": 0.6239130794839094
+  }
+}

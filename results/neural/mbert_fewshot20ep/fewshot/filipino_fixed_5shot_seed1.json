@@ -1,0 +1,22 @@
+{
+  "model": "mbert",
+  "trial": "filipino_fixed_5shot_seed1",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 20
+  },
+  "device": "mps",
+  "epochs_run": 20,
+  "seconds": 46.2,
+  "full": {
+    "n": 346,
+    "acc": 0.430635838150289,
+    "macro_f1": 0.25088913024959536
+  },
+  "dedup": {
+    "n": 346,
+    "acc": 0.430635838150289,
+    "macro_f1": 0.25088913024959536
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model": "han",
+  "trial": "kirnews_5shot_seed4",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 27.2,
+  "full": {
+    "n": 923,
+    "acc": 0.3087757313109426,
+    "macro_f1": 0.22610871240759037
+  },
+  "dedup": {
+    "n": 865,
+    "acc": 0.29826589595375724,
+    "macro_f1": 0.199320987562191
+  }
+}

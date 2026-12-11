@@ -1,0 +1,23 @@
+{
+  "model": "lstm",
+  "trial": "urdu_raw_50shot_seed2",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 50
+  },
+  "device": "cpu",
+  "epochs_run": 50,
+  "seconds": 70.3,
+  "full": {
+    "n": 262,
+    "acc": 0.4732824427480916,
+    "macro_f1": 0.4680437853107345
+  },
+  "dedup": {
+    "n": 262,
+    "acc": 0.4732824427480916,
+    "macro_f1": 0.4680437853107345
+  }
+}

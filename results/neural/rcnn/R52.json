@@ -1,0 +1,26 @@
+{
+  "model": "rcnn",
+  "dataset": "R52",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 64,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 16,
+  "seconds": 1386.3,
+  "best_epoch": 11,
+  "best_heldout_acc": 0.9479326186830015,
+  "full": {
+    "n": 2568,
+    "acc": 0.9236760124610592,
+    "macro_f1": 0.5779723472600552
+  },
+  "dedup": {
+    "n": 2562,
+    "acc": 0.9234972677595629,
+    "macro_f1": 0.5772446065234901
+  }
+}

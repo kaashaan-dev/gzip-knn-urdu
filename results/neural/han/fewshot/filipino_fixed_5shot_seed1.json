@@ -1,0 +1,23 @@
+{
+  "model": "han",
+  "trial": "filipino_fixed_5shot_seed1",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 2.7,
+  "full": {
+    "n": 346,
+    "acc": 0.37572254335260113,
+    "macro_f1": 0.29610303622662926
+  },
+  "dedup": {
+    "n": 346,
+    "acc": 0.37572254335260113,
+    "macro_f1": 0.29610303622662926
+  }
+}

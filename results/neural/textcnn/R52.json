@@ -1,0 +1,26 @@
+{
+  "model": "textcnn",
+  "dataset": "R52",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 32,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 17,
+  "seconds": 107.1,
+  "best_epoch": 12,
+  "best_heldout_acc": 0.9356814701378254,
+  "full": {
+    "n": 2568,
+    "acc": 0.9162772585669782,
+    "macro_f1": 0.6015792353059052
+  },
+  "dedup": {
+    "n": 2562,
+    "acc": 0.9160811865729899,
+    "macro_f1": 0.6006591992358566
+  }
+}

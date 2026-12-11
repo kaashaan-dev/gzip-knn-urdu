@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "trial": "filipino_fixed_5shot_seed3",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 2.1,
+  "full": {
+    "n": 346,
+    "acc": 0.4913294797687861,
+    "macro_f1": 0.4417072148415432
+  },
+  "dedup": {
+    "n": 346,
+    "acc": 0.4913294797687861,
+    "macro_f1": 0.4417072148415432
+  }
+}

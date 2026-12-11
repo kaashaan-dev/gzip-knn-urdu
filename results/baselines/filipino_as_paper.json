@@ -1,0 +1,23 @@
+{
+  "dataset": "filipino_as_paper",
+  "n_train": 3181,
+  "n_test": 3181,
+  "tfidf_lr": {
+    "full": {
+      "n": 3181,
+      "acc": 0.9754794089908834,
+      "macro_f1": 0.8793514781976409
+    },
+    "dedup": null,
+    "vocab_size": 6863,
+    "seconds": 0.1
+  },
+  "textlength": {
+    "full": {
+      "n": 3181,
+      "original_acc": 0.643508330713612,
+      "fair_acc": 0.4853819553599497,
+      "k1_acc": 0.4822382898459604
+    }
+  }
+}

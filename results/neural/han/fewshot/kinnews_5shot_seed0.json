@@ -1,0 +1,23 @@
+{
+  "model": "han",
+  "trial": "kinnews_5shot_seed0",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 35.6,
+  "full": {
+    "n": 4254,
+    "acc": 0.19487541137752704,
+    "macro_f1": 0.11743728037547342
+  },
+  "dedup": {
+    "n": 4182,
+    "acc": 0.18101386896221902,
+    "macro_f1": 0.10435608404456524
+  }
+}

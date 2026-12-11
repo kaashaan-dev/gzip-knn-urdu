@@ -1,0 +1,26 @@
+{
+  "model": "textcnn",
+  "dataset": "ohsumed",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 32,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 18,
+  "seconds": 54.2,
+  "best_epoch": 13,
+  "best_heldout_acc": 0.5552238805970149,
+  "full": {
+    "n": 4043,
+    "acc": 0.5486025228790502,
+    "macro_f1": 0.36864705364993255
+  },
+  "dedup": {
+    "n": 4043,
+    "acc": 0.5486025228790502,
+    "macro_f1": 0.36864705364993255
+  }
+}

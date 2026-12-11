@@ -1,0 +1,3 @@
+[submodule "external/npc_gzip"]
+	path = external/npc_gzip
+	url = https://github.com/bazingagin/npc_gzip.git

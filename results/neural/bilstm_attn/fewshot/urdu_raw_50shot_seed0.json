@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "trial": "urdu_raw_50shot_seed0",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 50
+  },
+  "device": "cpu",
+  "epochs_run": 50,
+  "seconds": 142.9,
+  "full": {
+    "n": 262,
+    "acc": 0.5648854961832062,
+    "macro_f1": 0.5628220140515223
+  },
+  "dedup": {
+    "n": 261,
+    "acc": 0.5632183908045977,
+    "macro_f1": 0.5613574713999292
+  }
+}

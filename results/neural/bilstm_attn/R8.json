@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "R8",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 343.5,
+  "full": {
+    "n": 2189,
+    "acc": 0.9588853357697579,
+    "macro_f1": 0.8919299430139025
+  },
+  "dedup": {
+    "n": 2185,
+    "acc": 0.9588100686498856,
+    "macro_f1": 0.8907399768089428
+  }
+}

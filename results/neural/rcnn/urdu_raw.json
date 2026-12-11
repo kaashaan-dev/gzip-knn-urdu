@@ -1,0 +1,26 @@
+{
+  "model": "rcnn",
+  "dataset": "urdu_raw",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 64,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 8,
+  "seconds": 89.3,
+  "best_epoch": 3,
+  "best_heldout_acc": 0.5079365079365079,
+  "full": {
+    "n": 262,
+    "acc": 0.648854961832061,
+    "macro_f1": 0.5474956822107081
+  },
+  "dedup": {
+    "n": 261,
+    "acc": 0.6513409961685823,
+    "macro_f1": 0.549701393497014
+  }
+}

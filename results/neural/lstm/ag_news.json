@@ -1,0 +1,23 @@
+{
+  "model": "lstm",
+  "dataset": "ag_news",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 872.6,
+  "full": {
+    "n": 7600,
+    "acc": 0.9188157894736843,
+    "macro_f1": 0.9186790043417525
+  },
+  "dedup": {
+    "n": 7599,
+    "acc": 0.9188051059349914,
+    "macro_f1": 0.9186660710799899
+  }
+}

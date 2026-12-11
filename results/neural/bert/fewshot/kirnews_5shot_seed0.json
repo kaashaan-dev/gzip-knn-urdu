@@ -1,0 +1,22 @@
+{
+  "model": "bert",
+  "trial": "kirnews_5shot_seed0",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 87.1,
+  "full": {
+    "n": 923,
+    "acc": 0.07258938244853738,
+    "macro_f1": 0.012137681159420289
+  },
+  "dedup": {
+    "n": 868,
+    "acc": 0.06336405529953917,
+    "macro_f1": 0.010746385306760453
+  }
+}

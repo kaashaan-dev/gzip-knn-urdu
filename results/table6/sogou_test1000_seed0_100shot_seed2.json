@@ -1,0 +1,5 @@
+{
+  "trial": "sogou_test1000_seed0_100shot_seed2",
+  "acc": 0.723,
+  "n_test": 1000
+}

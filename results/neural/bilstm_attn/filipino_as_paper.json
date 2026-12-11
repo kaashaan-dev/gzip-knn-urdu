@@ -1,0 +1,19 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "filipino_as_paper",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 10.0,
+  "full": {
+    "n": 3181,
+    "acc": 0.9981138006916064,
+    "macro_f1": 0.9911114055620381
+  },
+  "dedup": null
+}

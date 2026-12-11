@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "trial": "sogou_test1000_seed0_5shot_seed0",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 57.6,
+  "full": {
+    "n": 1000,
+    "acc": 0.628,
+    "macro_f1": 0.6311900350890988
+  },
+  "dedup": {
+    "n": 1000,
+    "acc": 0.628,
+    "macro_f1": 0.6311900350890988
+  }
+}

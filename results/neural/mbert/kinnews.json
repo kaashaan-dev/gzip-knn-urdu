@@ -1,0 +1,22 @@
+{
+  "model": "mbert",
+  "dataset": "kinnews",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 2696.0,
+  "full": {
+    "n": 4254,
+    "acc": 0.8594264221908792,
+    "macro_f1": 0.7553275967148566
+  },
+  "dedup": {
+    "n": 2028,
+    "acc": 0.7421104536489151,
+    "macro_f1": 0.6304463773020903
+  }
+}

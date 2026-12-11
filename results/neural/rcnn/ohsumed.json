@@ -1,0 +1,26 @@
+{
+  "model": "rcnn",
+  "dataset": "ohsumed",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 64,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 15,
+  "seconds": 630.7,
+  "best_epoch": 10,
+  "best_heldout_acc": 0.582089552238806,
+  "full": {
+    "n": 4043,
+    "acc": 0.5701211971308434,
+    "macro_f1": 0.4085908309049745
+  },
+  "dedup": {
+    "n": 4043,
+    "acc": 0.5701211971308434,
+    "macro_f1": 0.4085908309049745
+  }
+}

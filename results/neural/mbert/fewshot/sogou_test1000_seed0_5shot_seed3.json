@@ -1,0 +1,22 @@
+{
+  "model": "mbert",
+  "trial": "sogou_test1000_seed0_5shot_seed3",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 69.0,
+  "full": {
+    "n": 1000,
+    "acc": 0.214,
+    "macro_f1": 0.07618610107340763
+  },
+  "dedup": {
+    "n": 1000,
+    "acc": 0.214,
+    "macro_f1": 0.07618610107340763
+  }
+}

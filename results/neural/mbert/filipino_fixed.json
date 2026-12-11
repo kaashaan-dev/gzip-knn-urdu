@@ -1,0 +1,22 @@
+{
+  "model": "mbert",
+  "dataset": "filipino_fixed",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 329.8,
+  "full": {
+    "n": 346,
+    "acc": 0.9942196531791907,
+    "macro_f1": 0.7473363063447981
+  },
+  "dedup": {
+    "n": 337,
+    "acc": 0.9940652818991098,
+    "macro_f1": 0.7472619753295509
+  }
+}

@@ -1,0 +1,35 @@
+# Allowlist: ignore everything, then re-include code, docs and small result summaries.
+# Excluded: data/ (7.9 GB, re-downloadable, see README), .venv*/, distance matrices,
+# neighbour chunks, checkpoints, logs.
+/*
+!/.gitignore
+!/.gitmodules
+!/README.md
+!/requirements.lock.txt
+!/requirements-embed.lock.txt
+!/src/
+!/results/
+!/external/
+
+# external/: only the authors' repo, as a git submodule
+/external/*
+!/external/npc_gzip
+
+# results/: summaries only (.md / .json / .csv)
+/results/**/fast/
+/results/**/distance/
+/results/**/ckpt/
+/results/**/cache/
+/results/**/*.npy
+/results/**/*.npz
+/results/**/*.bin
+/results/**/*.pt
+/results/**/*.log
+/results/**/*.txt
+/results/**/*.stderr
+/results/**/*.model
+
+
+.DS_Store
+__pycache__/
+*.pyc

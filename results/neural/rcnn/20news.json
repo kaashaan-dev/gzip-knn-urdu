@@ -1,0 +1,26 @@
+{
+  "model": "rcnn",
+  "dataset": "20news",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 64,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 13,
+  "seconds": 2047.9,
+  "best_epoch": 8,
+  "best_heldout_acc": 0.9036251105216623,
+  "full": {
+    "n": 7532,
+    "acc": 0.8039033457249071,
+    "macro_f1": 0.80078867193236
+  },
+  "dedup": {
+    "n": 7532,
+    "acc": 0.8039033457249071,
+    "macro_f1": 0.80078867193236
+  }
+}

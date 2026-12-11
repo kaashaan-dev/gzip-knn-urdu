@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "urdu_raw",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 146.8,
+  "full": {
+    "n": 262,
+    "acc": 0.648854961832061,
+    "macro_f1": 0.612749823276139
+  },
+  "dedup": {
+    "n": 261,
+    "acc": 0.6475095785440613,
+    "macro_f1": 0.6119586296056885
+  }
+}

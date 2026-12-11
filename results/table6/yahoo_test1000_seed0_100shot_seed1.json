@@ -1,0 +1,5 @@
+{
+  "trial": "yahoo_test1000_seed0_100shot_seed1",
+  "acc": 0.424,
+  "n_test": 1000
+}

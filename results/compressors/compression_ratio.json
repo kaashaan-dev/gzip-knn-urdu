@@ -1,0 +1,98 @@
+[
+  {
+    "dataset": "ag_news",
+    "compressor": "gzip",
+    "per_text_ratio": 1.291,
+    "per_text_bpc": 6.199,
+    "joined_ratio": 2.357,
+    "joined_bpc": 3.395
+  },
+  {
+    "dataset": "ag_news",
+    "compressor": "bz2",
+    "per_text_ratio": 1.139,
+    "per_text_bpc": 7.023,
+    "joined_ratio": 3.11,
+    "joined_bpc": 2.572
+  },
+  {
+    "dataset": "ag_news",
+    "compressor": "lzma",
+    "per_text_ratio": 0.952,
+    "per_text_bpc": 8.405,
+    "joined_ratio": 2.864,
+    "joined_bpc": 2.793
+  },
+  {
+    "dataset": "ag_news",
+    "compressor": "zstd",
+    "per_text_ratio": 1.361,
+    "per_text_bpc": 5.876,
+    "joined_ratio": 2.495,
+    "joined_bpc": 3.206
+  },
+  {
+    "dataset": "dbpedia",
+    "compressor": "gzip",
+    "per_text_ratio": 1.419,
+    "per_text_bpc": 5.689,
+    "joined_ratio": 2.551,
+    "joined_bpc": 3.164
+  },
+  {
+    "dataset": "dbpedia",
+    "compressor": "bz2",
+    "per_text_ratio": 1.261,
+    "per_text_bpc": 6.404,
+    "joined_ratio": 3.217,
+    "joined_bpc": 2.509
+  },
+  {
+    "dataset": "dbpedia",
+    "compressor": "lzma",
+    "per_text_ratio": 1.097,
+    "per_text_bpc": 7.36,
+    "joined_ratio": 3.104,
+    "joined_bpc": 2.6
+  },
+  {
+    "dataset": "dbpedia",
+    "compressor": "zstd",
+    "per_text_ratio": 1.458,
+    "per_text_bpc": 5.536,
+    "joined_ratio": 2.618,
+    "joined_bpc": 3.084
+  },
+  {
+    "dataset": "sogou",
+    "compressor": "gzip",
+    "per_text_ratio": 2.809,
+    "per_text_bpc": 2.849,
+    "joined_ratio": 3.567,
+    "joined_bpc": 2.244
+  },
+  {
+    "dataset": "sogou",
+    "compressor": "bz2",
+    "per_text_ratio": 3.141,
+    "per_text_bpc": 2.548,
+    "joined_ratio": 4.664,
+    "joined_bpc": 1.716
+  },
+  {
+    "dataset": "sogou",
+    "compressor": "lzma",
+    "per_text_ratio": 2.651,
+    "per_text_bpc": 3.019,
+    "joined_ratio": 4.916,
+    "joined_bpc": 1.628
+  },
+  {
+    "dataset": "sogou",
+    "compressor": "zstd",
+    "per_text_ratio": 2.67,
+    "per_text_bpc": 2.997,
+    "joined_ratio": 3.605,
+    "joined_bpc": 2.22
+  }
+]

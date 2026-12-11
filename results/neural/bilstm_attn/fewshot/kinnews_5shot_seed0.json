@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "trial": "kinnews_5shot_seed0",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 152.5,
+  "full": {
+    "n": 4254,
+    "acc": 0.28138222849083216,
+    "macro_f1": 0.2435242168306238
+  },
+  "dedup": {
+    "n": 4182,
+    "acc": 0.26901004304160686,
+    "macro_f1": 0.2353026390423963
+  }
+}

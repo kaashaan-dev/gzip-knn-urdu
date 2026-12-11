@@ -1,0 +1,26 @@
+{
+  "model": "charcnn",
+  "dataset": "ag_news",
+  "config": {
+    "lr": 0.0001,
+    "gamma": 1.0,
+    "batch": 32,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 14,
+  "seconds": 2601.4,
+  "best_epoch": 9,
+  "best_heldout_acc": 0.8956666666666667,
+  "full": {
+    "n": 7600,
+    "acc": 0.8917105263157895,
+    "macro_f1": 0.8921477069541989
+  },
+  "dedup": {
+    "n": 7599,
+    "acc": 0.8916962758257665,
+    "macro_f1": 0.8921302401035683
+  }
+}

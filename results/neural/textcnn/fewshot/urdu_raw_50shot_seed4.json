@@ -1,0 +1,23 @@
+{
+  "model": "textcnn",
+  "trial": "urdu_raw_50shot_seed4",
+  "config": {
+    "lr": 0.0001,
+    "gamma": 1.0,
+    "batch": 1,
+    "epochs": 60
+  },
+  "device": "mps",
+  "epochs_run": 60,
+  "seconds": 22.8,
+  "full": {
+    "n": 262,
+    "acc": 0.5152671755725191,
+    "macro_f1": 0.4834753721728061
+  },
+  "dedup": {
+    "n": 262,
+    "acc": 0.5152671755725191,
+    "macro_f1": 0.4834753721728061
+  }
+}

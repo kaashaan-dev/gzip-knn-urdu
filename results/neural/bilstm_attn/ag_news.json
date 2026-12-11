@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "ag_news",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 1281.6,
+  "full": {
+    "n": 7600,
+    "acc": 0.9175,
+    "macro_f1": 0.917391402486379
+  },
+  "dedup": {
+    "n": 7599,
+    "acc": 0.9174891433083301,
+    "macro_f1": 0.9173776354008094
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "swahili",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 2594.3,
+  "full": {
+    "n": 7338,
+    "acc": 0.8627691469065141,
+    "macro_f1": 0.7275545570444589
+  },
+  "dedup": {
+    "n": 7304,
+    "acc": 0.8621303395399781,
+    "macro_f1": 0.7268553003325473
+  }
+}

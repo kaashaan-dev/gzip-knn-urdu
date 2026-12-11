@@ -1,0 +1,22 @@
+{
+  "model": "mbert",
+  "trial": "kinnews_5shot_seed0",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 230.7,
+  "full": {
+    "n": 4254,
+    "acc": 0.08744710860366714,
+    "macro_f1": 0.04356552126451742
+  },
+  "dedup": {
+    "n": 4182,
+    "acc": 0.08799617407938785,
+    "macro_f1": 0.04350806512322959
+  }
+}

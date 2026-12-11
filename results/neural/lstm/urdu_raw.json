@@ -1,0 +1,23 @@
+{
+  "model": "lstm",
+  "dataset": "urdu_raw",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 71.2,
+  "full": {
+    "n": 262,
+    "acc": 0.5954198473282443,
+    "macro_f1": 0.5836781195658691
+  },
+  "dedup": {
+    "n": 261,
+    "acc": 0.5938697318007663,
+    "macro_f1": 0.5825386286817962
+  }
+}

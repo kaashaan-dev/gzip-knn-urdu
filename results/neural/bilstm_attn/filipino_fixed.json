@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "filipino_fixed",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 10.1,
+  "full": {
+    "n": 346,
+    "acc": 0.9797687861271677,
+    "macro_f1": 0.7325340559389146
+  },
+  "dedup": {
+    "n": 337,
+    "acc": 0.9792284866468842,
+    "macro_f1": 0.732200566383475
+  }
+}

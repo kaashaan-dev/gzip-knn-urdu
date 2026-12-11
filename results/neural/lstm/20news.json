@@ -1,0 +1,23 @@
+{
+  "model": "lstm",
+  "dataset": "20news",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 52.5,
+  "full": {
+    "n": 7532,
+    "acc": 0.3308550185873606,
+    "macro_f1": 0.32617220958332094
+  },
+  "dedup": {
+    "n": 7532,
+    "acc": 0.3308550185873606,
+    "macro_f1": 0.32617220958332094
+  }
+}

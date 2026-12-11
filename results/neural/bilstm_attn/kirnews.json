@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "kirnews",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 602.3,
+  "full": {
+    "n": 923,
+    "acc": 0.7757313109425785,
+    "macro_f1": 0.49938187368622416
+  },
+  "dedup": {
+    "n": 130,
+    "acc": 0.8461538461538461,
+    "macro_f1": 0.4770447266071837
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model": "han",
+  "trial": "urdu_raw_100shot_seed1",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 50
+  },
+  "device": "cpu",
+  "epochs_run": 50,
+  "seconds": 68.4,
+  "full": {
+    "n": 262,
+    "acc": 0.5801526717557252,
+    "macro_f1": 0.5701330469542389
+  },
+  "dedup": {
+    "n": 261,
+    "acc": 0.578544061302682,
+    "macro_f1": 0.5689189189189189
+  }
+}

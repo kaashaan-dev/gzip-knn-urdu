@@ -1,0 +1,23 @@
+{
+  "model": "han",
+  "trial": "sogou_test1000_seed0_5shot_seed4",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 12.9,
+  "full": {
+    "n": 1000,
+    "acc": 0.517,
+    "macro_f1": 0.5190124630803886
+  },
+  "dedup": {
+    "n": 1000,
+    "acc": 0.517,
+    "macro_f1": 0.5190124630803886
+  }
+}

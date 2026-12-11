@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "trial": "swahili_5shot_seed3",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 65.6,
+  "full": {
+    "n": 7338,
+    "acc": 0.44289997274461707,
+    "macro_f1": 0.38402107007756897
+  },
+  "dedup": {
+    "n": 7338,
+    "acc": 0.44289997274461707,
+    "macro_f1": 0.38402107007756897
+  }
+}

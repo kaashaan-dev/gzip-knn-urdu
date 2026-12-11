@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "kinnews",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 3025.3,
+  "full": {
+    "n": 4254,
+    "acc": 0.8309826046074283,
+    "macro_f1": 0.6985424632208576
+  },
+  "dedup": {
+    "n": 2028,
+    "acc": 0.6883629191321499,
+    "macro_f1": 0.5474586271717559
+  }
+}

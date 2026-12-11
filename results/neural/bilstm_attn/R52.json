@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "R52",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 435.0,
+  "full": {
+    "n": 2568,
+    "acc": 0.881619937694704,
+    "macro_f1": 0.3784904226915678
+  },
+  "dedup": {
+    "n": 2562,
+    "acc": 0.8813427010148321,
+    "macro_f1": 0.3765986870849685
+  }
+}

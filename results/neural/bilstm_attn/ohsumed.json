@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "ohsumed",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 373.2,
+  "full": {
+    "n": 4043,
+    "acc": 0.468464011872372,
+    "macro_f1": 0.2727228628688661
+  },
+  "dedup": {
+    "n": 4043,
+    "acc": 0.468464011872372,
+    "macro_f1": 0.2727228628688661
+  }
+}

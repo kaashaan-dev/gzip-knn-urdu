@@ -1,0 +1,22 @@
+{
+  "model": "mbert",
+  "dataset": "kirnews",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 262.8,
+  "full": {
+    "n": 923,
+    "acc": 0.8342361863488624,
+    "macro_f1": 0.56015105527106
+  },
+  "dedup": {
+    "n": 130,
+    "acc": 0.8923076923076924,
+    "macro_f1": 0.7649270056184949
+  }
+}

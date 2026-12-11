@@ -1,0 +1,23 @@
+{
+  "model": "han",
+  "dataset": "ohsumed",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.5,
+    "batch": 256,
+    "epochs": 6
+  },
+  "device": "cpu",
+  "epochs_run": 6,
+  "seconds": 26.6,
+  "full": {
+    "n": 4043,
+    "acc": 0.15137274301261439,
+    "macro_f1": 0.01442392806099492
+  },
+  "dedup": {
+    "n": 4043,
+    "acc": 0.15137274301261439,
+    "macro_f1": 0.01442392806099492
+  }
+}

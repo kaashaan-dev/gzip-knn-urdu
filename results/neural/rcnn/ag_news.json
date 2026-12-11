@@ -1,0 +1,26 @@
+{
+  "model": "rcnn",
+  "dataset": "ag_news",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 64,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 8,
+  "seconds": 1212.0,
+  "best_epoch": 3,
+  "best_heldout_acc": 0.91825,
+  "full": {
+    "n": 7600,
+    "acc": 0.9118421052631579,
+    "macro_f1": 0.9118985417425112
+  },
+  "dedup": {
+    "n": 7599,
+    "acc": 0.911830504013686,
+    "macro_f1": 0.9118833413732088
+  }
+}

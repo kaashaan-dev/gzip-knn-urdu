@@ -1,0 +1,26 @@
+{
+  "model": "charcnn",
+  "dataset": "R52",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 32,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 24,
+  "seconds": 251.3,
+  "best_epoch": 19,
+  "best_heldout_acc": 0.8238897396630934,
+  "full": {
+    "n": 2568,
+    "acc": 0.7862149532710281,
+    "macro_f1": 0.15239814523610057
+  },
+  "dedup": {
+    "n": 2562,
+    "acc": 0.7857142857142857,
+    "macro_f1": 0.15115969270066537
+  }
+}

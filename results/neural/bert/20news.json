@@ -1,0 +1,22 @@
+{
+  "model": "bert",
+  "dataset": "20news",
+  "config": {
+    "lr": 2e-05,
+    "batch": 128,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 1866.8,
+  "full": {
+    "n": 7532,
+    "acc": 0.8359001593202336,
+    "macro_f1": 0.8222763770234046
+  },
+  "dedup": {
+    "n": 7532,
+    "acc": 0.8359001593202336,
+    "macro_f1": 0.8222763770234046
+  }
+}

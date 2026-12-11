@@ -1,0 +1,22 @@
+{
+  "model": "bert",
+  "trial": "filipino_as_paper_5shot_seed3",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 20
+  },
+  "device": "mps",
+  "epochs_run": 20,
+  "seconds": 47.2,
+  "full": {
+    "n": 3181,
+    "acc": 0.419993712668972,
+    "macro_f1": 0.3446625791044897
+  },
+  "dedup": {
+    "n": 3161,
+    "acc": 0.4179057260360645,
+    "macro_f1": 0.34123997068495143
+  }
+}

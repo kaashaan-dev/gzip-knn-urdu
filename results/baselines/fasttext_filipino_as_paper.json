@@ -1,0 +1,10 @@
+{
+  "dataset": "filipino_as_paper",
+  "lr": 0.5,
+  "full": {
+    "n": 3181,
+    "acc": 1.0,
+    "macro_f1": 1.0
+  },
+  "dedup": null
+}

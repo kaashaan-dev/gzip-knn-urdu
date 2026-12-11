@@ -1,0 +1,10 @@
+{
+  "train_sha256": "4c87b974b28d1aeff210380c3b145e58623aaba31fd84019c7ba68810c892e42",
+  "test_sha256": "402ceed3cb50a81ba434557e6c30fa4c9350a37dc9730b005d3a1d6caff049fc",
+  "n_train": 17014,
+  "n_test": 4254,
+  "topk": 100,
+  "chunk": 200,
+  "k_part": 2,
+  "compressor": "cosine"
+}

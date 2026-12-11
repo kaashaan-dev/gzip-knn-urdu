@@ -1,0 +1,22 @@
+{
+  "model": "mbert",
+  "trial": "swahili_5shot_seed3",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 316.2,
+  "full": {
+    "n": 7338,
+    "acc": 0.11787953120741347,
+    "macro_f1": 0.10000271532120535
+  },
+  "dedup": {
+    "n": 7338,
+    "acc": 0.11787953120741347,
+    "macro_f1": 0.10000271532120535
+  }
+}

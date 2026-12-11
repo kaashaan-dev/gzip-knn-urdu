@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "trial": "filipino_as_paper_5shot_seed3",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 2.2,
+  "full": {
+    "n": 3181,
+    "acc": 0.5451116001257467,
+    "macro_f1": 0.5854775114922952
+  },
+  "dedup": {
+    "n": 3161,
+    "acc": 0.5422334704207529,
+    "macro_f1": 0.5722206122597439
+  }
+}

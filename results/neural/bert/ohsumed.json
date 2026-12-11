@@ -1,0 +1,22 @@
+{
+  "model": "bert",
+  "dataset": "ohsumed",
+  "config": {
+    "lr": 2e-05,
+    "batch": 128,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 1991.7,
+  "full": {
+    "n": 4043,
+    "acc": 0.5302992827108582,
+    "macro_f1": 0.26056970212186303
+  },
+  "dedup": {
+    "n": 4043,
+    "acc": 0.5302992827108582,
+    "macro_f1": 0.26056970212186303
+  }
+}

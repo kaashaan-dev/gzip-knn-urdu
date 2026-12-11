@@ -1,0 +1,5 @@
+{
+  "trial": "ag_news_test1000_seed0_100shot_seed1",
+  "acc": 0.743,
+  "n_test": 1000
+}

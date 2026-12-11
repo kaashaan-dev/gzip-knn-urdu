@@ -1,0 +1,23 @@
+{
+  "model": "rcnn",
+  "trial": "urdu_raw_50shot_seed0",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 1,
+    "epochs": 60
+  },
+  "device": "cpu",
+  "epochs_run": 60,
+  "seconds": 509.6,
+  "full": {
+    "n": 262,
+    "acc": 0.5381679389312977,
+    "macro_f1": 0.5297764725077501
+  },
+  "dedup": {
+    "n": 261,
+    "acc": 0.5363984674329502,
+    "macro_f1": 0.5274074074074073
+  }
+}

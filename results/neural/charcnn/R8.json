@@ -1,0 +1,26 @@
+{
+  "model": "charcnn",
+  "dataset": "R8",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 32,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 19,
+  "seconds": 171.7,
+  "best_epoch": 14,
+  "best_heldout_acc": 0.916058394160584,
+  "full": {
+    "n": 2189,
+    "acc": 0.8889904065783463,
+    "macro_f1": 0.5615684360111042
+  },
+  "dedup": {
+    "n": 2185,
+    "acc": 0.888787185354691,
+    "macro_f1": 0.5592246860111041
+  }
+}

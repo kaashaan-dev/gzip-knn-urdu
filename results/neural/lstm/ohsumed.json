@@ -1,0 +1,23 @@
+{
+  "model": "lstm",
+  "dataset": "ohsumed",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 181.7,
+  "full": {
+    "n": 4043,
+    "acc": 0.29557259460796437,
+    "macro_f1": 0.07139851140908159
+  },
+  "dedup": {
+    "n": 4043,
+    "acc": 0.29557259460796437,
+    "macro_f1": 0.07139851140908159
+  }
+}

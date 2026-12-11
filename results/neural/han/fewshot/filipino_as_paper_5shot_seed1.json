@@ -1,0 +1,23 @@
+{
+  "model": "han",
+  "trial": "filipino_as_paper_5shot_seed1",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 2.8,
+  "full": {
+    "n": 3181,
+    "acc": 0.45677459918264696,
+    "macro_f1": 0.40242572736749194
+  },
+  "dedup": {
+    "n": 3158,
+    "acc": 0.45281823939202026,
+    "macro_f1": 0.3943393785333543
+  }
+}

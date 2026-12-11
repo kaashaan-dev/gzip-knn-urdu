@@ -1,0 +1,23 @@
+{
+  "model": "han",
+  "trial": "swahili_5shot_seed2",
+  "config": {
+    "lr": 0.01,
+    "gamma": 0.99,
+    "batch": 1,
+    "epochs": 80
+  },
+  "device": "cpu",
+  "epochs_run": 80,
+  "seconds": 18.3,
+  "full": {
+    "n": 7338,
+    "acc": 0.28168438266557644,
+    "macro_f1": 0.271144670247767
+  },
+  "dedup": {
+    "n": 7338,
+    "acc": 0.28168438266557644,
+    "macro_f1": 0.271144670247767
+  }
+}

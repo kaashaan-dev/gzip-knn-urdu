@@ -1,0 +1,23 @@
+{
+  "model": "han",
+  "dataset": "ag_news",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.5,
+    "batch": 256,
+    "epochs": 6
+  },
+  "device": "cpu",
+  "epochs_run": 6,
+  "seconds": 159.7,
+  "full": {
+    "n": 7600,
+    "acc": 0.9044736842105263,
+    "macro_f1": 0.9043583376868279
+  },
+  "dedup": {
+    "n": 7599,
+    "acc": 0.9044611133043822,
+    "macro_f1": 0.9043428383686967
+  }
+}

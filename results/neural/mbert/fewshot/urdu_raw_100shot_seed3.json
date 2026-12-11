@@ -1,0 +1,22 @@
+{
+  "model": "mbert",
+  "trial": "urdu_raw_100shot_seed3",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 174.8,
+  "full": {
+    "n": 262,
+    "acc": 0.5534351145038168,
+    "macro_f1": 0.5343814080656186
+  },
+  "dedup": {
+    "n": 262,
+    "acc": 0.5534351145038168,
+    "macro_f1": 0.5343814080656186
+  }
+}

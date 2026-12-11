@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attn",
+  "dataset": "20news",
+  "config": {
+    "lr": 0.001,
+    "gamma": 0.9,
+    "batch": 64,
+    "epochs": 20
+  },
+  "device": "cpu",
+  "epochs_run": 20,
+  "seconds": 1976.2,
+  "full": {
+    "n": 7532,
+    "acc": 0.6845459373340415,
+    "macro_f1": 0.6892112317373313
+  },
+  "dedup": {
+    "n": 7532,
+    "acc": 0.6845459373340415,
+    "macro_f1": 0.6892112317373313
+  }
+}

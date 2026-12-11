@@ -1,0 +1,26 @@
+{
+  "model": "rcnn",
+  "dataset": "R8",
+  "config": {
+    "lr": 0.001,
+    "gamma": 1.0,
+    "batch": 64,
+    "epochs": 50,
+    "patience": 5
+  },
+  "device": "mps",
+  "epochs_run": 13,
+  "seconds": 945.9,
+  "best_epoch": 8,
+  "best_heldout_acc": 0.958029197080292,
+  "full": {
+    "n": 2189,
+    "acc": 0.9680219278209228,
+    "macro_f1": 0.9176585185091498
+  },
+  "dedup": {
+    "n": 2185,
+    "acc": 0.9679633867276888,
+    "macro_f1": 0.91656130543037
+  }
+}

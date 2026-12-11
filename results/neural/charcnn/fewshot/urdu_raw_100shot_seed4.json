@@ -1,0 +1,23 @@
+{
+  "model": "charcnn",
+  "trial": "urdu_raw_100shot_seed4",
+  "config": {
+    "lr": 0.0001,
+    "gamma": 1.0,
+    "batch": 1,
+    "epochs": 60
+  },
+  "device": "mps",
+  "epochs_run": 60,
+  "seconds": 134.2,
+  "full": {
+    "n": 262,
+    "acc": 0.6106870229007634,
+    "macro_f1": 0.6023214285714286
+  },
+  "dedup": {
+    "n": 262,
+    "acc": 0.6106870229007634,
+    "macro_f1": 0.6023214285714286
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "trial": "dbpedia_test1000_seed0_100shot_seed0",
+  "acc": 0.869,
+  "n_test": 1000
+}

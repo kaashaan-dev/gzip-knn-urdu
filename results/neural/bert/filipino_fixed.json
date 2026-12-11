@@ -1,0 +1,22 @@
+{
+  "model": "bert",
+  "dataset": "filipino_fixed",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 5
+  },
+  "device": "mps",
+  "epochs_run": 5,
+  "seconds": 282.4,
+  "full": {
+    "n": 346,
+    "acc": 0.9913294797687862,
+    "macro_f1": 0.7451953748006379
+  },
+  "dedup": {
+    "n": 337,
+    "acc": 0.9910979228486647,
+    "macro_f1": 0.7450623700623701
+  }
+}

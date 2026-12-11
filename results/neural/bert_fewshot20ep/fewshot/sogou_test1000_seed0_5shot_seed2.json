@@ -1,0 +1,22 @@
+{
+  "model": "bert",
+  "trial": "sogou_test1000_seed0_5shot_seed2",
+  "config": {
+    "lr": 1e-05,
+    "batch": 16,
+    "epochs": 20
+  },
+  "device": "mps",
+  "epochs_run": 20,
+  "seconds": 133.7,
+  "full": {
+    "n": 1000,
+    "acc": 0.36,
+    "macro_f1": 0.3180775544120128
+  },
+  "dedup": {
+    "n": 1000,
+    "acc": 0.36,
+    "macro_f1": 0.3180775544120128
+  }
+}
