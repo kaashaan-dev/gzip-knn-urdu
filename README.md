@@ -90,7 +90,7 @@ src/run_urdu.sh
 .venv/bin/python -I src/urdu_report.py
 
 # 5. Baselines
-.venv/bin/python -I src/baselines.py ...                 # TF-IDF+LR, TextLength+kNN
+.venv/bin/python -I src/baselines.py urdu_raw             # TF-IDF+LR, TextLength+kNN on one dataset
 src/run_neural.sh urdu                                   # neural models; steps listed in the script header
 
 # 6. Tables
